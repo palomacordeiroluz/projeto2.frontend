@@ -1,4 +1,34 @@
 *{
-    margin:0;
-    padding:0;
+    margin:0;//REMOVE O ESPACO EXTERNO
+    padding:0;//REMOVE O ESPACO INTERNO
+    box-sizing:border-box;//largura e altura do elemrnto. evitando que estoure
+}
+/*
+margin:10px - todos os lados
+margin:10px 20px - 10px em cima e em baixo, 20px nas laterais
+margin:10px 15px 20px 10px; (cima, direita, baixo, esquerda)
+*/
+body{
+    background:transparent;
+    /*background-image:linear-gradient(pink, green);*/
+}
+#texto1{
+    color:blue;
+    font-size:40px;
+    from-family:arial;
+}
+#texto2{
+    color:green;
+    font-size:50px;
+    from-family:poppins;
+}
+#texto3{
+    color:red;
+    font-size:50px;
+    from-family:poppins;
+}
+.texto{
+    color:purple;
+    font-size:70px;
+    from-family:poppins;
 }
